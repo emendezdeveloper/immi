@@ -1,0 +1,44 @@
+const brands = [
+    {
+        image: '/img/brands/Apple-Logo.webp',
+        name: 'Apple'
+    },
+    {
+        image: '/img/brands/honor-logo.png',
+        name: 'Honor'
+    },
+    {
+        image: '/img/brands/huawei-logo.png',
+        name: 'Huawei'
+    },
+    {
+        image: '/img/brands/realme-logo.webp',
+        name: 'Realme'
+    },
+    {
+        image: '/img/brands/Samsung_Logo.webp',
+        name: 'Samsung'
+    },
+    {
+        image: '/img/brands/xiaomi-logo.webp',
+        name: 'Xiaomi'
+    }
+]
+
+export const Brands = () => {
+    return (
+        <div className="flex flex-col items-center gap-3 pt-16 pb-12">
+            <h2 className="font-bold text-2xl">Marcas que disponemos</h2>
+            <p className="w-2/3 text-center text-sm md:text-base">
+                Tenemos una amplia variedad de marcas reconocidas a nivel mundial para ofrecerte productos de la mejor calidad.
+            </p>
+            <div className="grid grid-cols-3 gap-6 mt-8 items-center md:grid-cols-6">
+                {brands.map((brand, index) => (
+                    <div key={index}>
+                        <img src={brand.image} alt={brand.name} />
+                    </div>
+                ))}
+            </div>
+        </div>
+    )
+}
